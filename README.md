@@ -6,4 +6,4 @@ This project uses Java, Maven, and Playwright for automation testing.
 - Java 21
 - Maven
 - Playwright
-- IntelliJ IDEA
+- IntelliJ IDEA 2025.2.6.1 (Community Edition)
